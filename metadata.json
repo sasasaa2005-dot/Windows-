@@ -1,0 +1,6 @@
+{
+  "name": "WinLab VM — Тренажёр администрирования Windows",
+  "description": "Интерактивная виртуальная машина Windows для практического обучения основам системного администрирования: процессы, службы, сеть TCP/IP, пользователи, права NTFS, брандмауэр и командная строка.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
